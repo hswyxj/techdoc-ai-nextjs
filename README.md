@@ -132,6 +132,14 @@ Step 3: DocGenerator → AI 生成文档 → docx.js 打包下载
 
 `AgentTask.progress` 字段（0-100）由 orchestrator 在 `task_progress` 事件中实时更新，TaskBoard 每 2 秒轮询展示。
 
+## 打赏
+
+如果这个项目对你有帮助，欢迎请作者喝杯咖啡 ☕
+
+<img src="hsw.jpg" alt="打赏二维码" width="300" />
+
+> 您的每一份支持都是我持续维护的动力，感谢！
+
 ## License
 
 MIT
