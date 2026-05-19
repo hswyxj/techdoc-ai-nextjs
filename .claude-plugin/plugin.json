@@ -1,0 +1,16 @@
+{
+  "name": "techdoc-skills",
+  "description": "项目自定义 Skills：组件开发、调试修复、样式处理、性能优化、工作流",
+  "version": "1.0.0",
+  "author": {
+    "name": "hsw"
+  },
+  "keywords": [
+    "skills",
+    "components",
+    "debugging",
+    "styles",
+    "performance",
+    "workflow"
+  ]
+}

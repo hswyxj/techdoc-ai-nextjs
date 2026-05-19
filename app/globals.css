@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* 全局平滑滚动 */
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* 全局滚动条样式 - 极简细滚动条 */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #e8e6dc transparent;
+  }
+
+  *::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background-color: #e8e6dc;
+    border-radius: 3px;
+    transition: background-color 0.2s ease;
+  }
+
+  *::-webkit-scrollbar-thumb:hover {
+    background-color: #c96442;
+  }
+
+  *::-webkit-scrollbar-thumb:active {
+    background-color: #b55a38;
+  }
+
+  *::-webkit-scrollbar-corner {
+    background: transparent;
+  }
+}
