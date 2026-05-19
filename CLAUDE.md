@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## 项目概述
 
-AI智能项目技术文档分析整理系统 — 基于 AI 大模型的 Web 端技术文档自动生成工具。用户上传合同 Word 文档，系统通过 AI 分析提取项目信息，最终生成标准技术文档。支持 Agent 模式：一键完成分析+文档生成，带三级自愈和经验积累。
+AI智能项目技术文档分析整理系统 — 基于 AI 大模型的 Web 端技术文档自动生成工具。用户提供合同配置信息，系统通过 AI 分析提取项目信息，最终生成标准技术文档。支持 Agent 模式：一键完成分析+文档生成，带三级自愈和经验积累。
 
 ## 开发命令
 
